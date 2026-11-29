@@ -1,0 +1,35 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "twilightforest"
+        }
+    ],
+    "entity": "twilightforest:maze_slime",
+    "variants": [],
+    "name_color": "#819D92",
+    "display": {
+        "scale": 2.0
+    },
+    "sim_cost": 512,
+    "input": "hostilenetworks:prediction_matrix",
+    "base_drop": {
+        "id": "hostilenetworks:twilight_prediction",
+        "count": 1
+    },
+    "trivia": "hostilenetworks.trivia.maze_slime",
+    "fabricator_drops": [
+        {
+            "id": "twilightforest:maze_slime_ball",
+            "count": 32
+        },
+        {
+            "id": "twilightforest:maze_slime_block",
+            "count": 3
+        },
+        {
+            "id": "twilightforest:charm_of_keeping_1",
+            "count": 1
+        }
+    ]
+}
