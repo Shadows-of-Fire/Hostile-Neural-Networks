@@ -5,11 +5,11 @@
   }],
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "tag": "minecraft:leaves" }
+    "hostilenetworks:twilight_prediction",
+    "hostilenetworks:twilight_prediction",
+    "hostilenetworks:twilight_prediction",
+    "hostilenetworks:twilight_prediction",
+    "#minecraft:leaves"
   ],
   "result": {
     "id": "twilightforest:steeleaf_ingot",

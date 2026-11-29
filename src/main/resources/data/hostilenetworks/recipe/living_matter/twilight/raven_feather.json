@@ -5,8 +5,8 @@
   }],
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "minecraft:feather" }
+    "hostilenetworks:twilight_prediction",
+    "minecraft:feather"
   ],
   "result": {
     "id": "twilightforest:raven_feather",

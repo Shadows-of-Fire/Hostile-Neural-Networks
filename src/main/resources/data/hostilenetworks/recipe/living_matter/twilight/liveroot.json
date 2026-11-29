@@ -5,11 +5,11 @@
   }],
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "minecraft:stick" }
+    "hostilenetworks:twilight_prediction",
+    "hostilenetworks:twilight_prediction",
+    "hostilenetworks:twilight_prediction",
+    "hostilenetworks:twilight_prediction",
+    "minecraft:stick"
   ],
   "result": {
     "id": "twilightforest:liveroot",

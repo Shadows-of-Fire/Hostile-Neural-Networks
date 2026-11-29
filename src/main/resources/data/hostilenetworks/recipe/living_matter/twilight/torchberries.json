@@ -5,8 +5,8 @@
   }],
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    { "item": "hostilenetworks:twilight_prediction" },
-    { "item": "minecraft:sweet_berries" }
+    "hostilenetworks:twilight_prediction",
+    "minecraft:sweet_berries"
   ],
   "result": {
     "id": "twilightforest:torchberries",

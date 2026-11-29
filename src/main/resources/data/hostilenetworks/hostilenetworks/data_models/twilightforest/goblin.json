@@ -5,7 +5,7 @@
             "modid": "twilightforest"
         }
     ],
-    "entity": "twilightforest:blockchain_goblin",
+    "entity": "twilightforest:block_and_chain_goblin",
     "variants": [
         "twilightforest:lower_goblin_knight",
         "twilightforest:upper_goblin_knight"
