@@ -1,3 +1,17 @@
+## 7.1.0
+* Added support for Sable (via `Clearable`), which prevents a dupe.
+* Data Centers no longer attempt to force load chunks when crossing chunk boundaries.
+* Fixed a bug in initial chunk sync for data centers, which caused ghost entities to not spawn until the GUI was opened.
+* Fully-trained models may now be extracted from the Simulation Chamber.
+* IO ports can now be locked via shift-right-click, which prevents their mode from being accidentally changed.
+  * IO Port modes will no longer cycle at all unless the player has an empty hand.
+* The Twilight Forest's Maze Slime now has its own data model, and is no longer a variant of the Slime.
+  * The new model fabricates Maze Slimeballs, Maze Slime Blocks, and the Charm of Keeping I.
+* Fixed an issue where the Twilight Forest living matter recipes and the Twilight Goblin data model failed to load.
+* Fixed an issue where the Deep Learner's Curios slot icon displayed as a missing texture.
+* Grath: Updated Mimic prediction tables.
+* BlueMaple: Updated Chinese translation.
+
 ## 7.0.0
 * Updated to Minecraft 26.1.2
   * Datapacks and worlds from 1.21.1 are not compatible with this update.
